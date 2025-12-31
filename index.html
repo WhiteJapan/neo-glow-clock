@@ -1,0 +1,38 @@
+ <!DOCTYPE html>
+ <html lang="ja">
+ <head>
+   <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+   <title>NeoGlow Clock</title>
+   <link rel="stylesheet" href="style.css">
+   <link rel="icon" href="favicon.png"> <!-- Faviconの設定 -->
+ </head>
+<body>
+  <div class="clock">
+    <!-- 日付部分 -->
+    <div class="date-section">
+      <div class="date">2025-04-12 SAT</div>
+    </div>
+    <!-- 時刻部分 -->
+    <div class="time-section">
+      <span class="hours">21</span>
+      <span class="colon">:</span>
+      <span class="minutes">46</span>
+      <span class="seconds">37</span>
+      <span class="ampm">AM</span> <!-- AM/PM表記 -->
+    </div>
+    <!-- 時間形式切り替え -->
+    <div class="settings">
+      <label for="time-toggle">AM/PM:</label>
+      <label class="toggle-switch">
+        <input type="checkbox" id="time-toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </div>
+ <script src="script.js"></script>
+ <div class="version-label">ver.1.0</div>
+</body>
+</html>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#00FF00">
